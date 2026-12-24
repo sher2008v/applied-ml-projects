@@ -1,0 +1,6 @@
+name: ML-DL
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+prefix: C:\Users\Island\anaconda3\envs\ML-DL
